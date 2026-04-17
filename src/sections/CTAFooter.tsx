@@ -32,7 +32,7 @@ export function CTAFooter() {
               href="tel:+905000000000"
               className="inline-block mt-6 text-[#FFB800] font-semibold text-2xl hover:underline"
             >
-              0542 490 49 04
+              0500 000 00 00
             </a>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
@@ -72,7 +72,7 @@ export function CTAFooter() {
             <p className="text-white font-bold text-lg tracking-tight">KAHTA TAKSİ</p>
             <p className="caption-text text-[#888888] mt-2">7/24 Güvenilir Taksi Hizmeti</p>
             <a
-              href="tel:+905424904904"
+              href="tel:+905000000000"
               className="body-text text-[#888888] hover:text-white transition-colors duration-200 mt-2 inline-block"
             >
               0500 000 00 00
